@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-17 by Uganda Revenue Authority — 281 rates, first 60 shown. Updated 2026-12-17.</summary>
+<summary>Table as text: published 2026-12-18 by Uganda Revenue Authority — 281 rates, first 60 shown. Updated 2026-12-18.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
