@@ -32,17 +32,17 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-21 by Uganda Revenue Authority — 281 rates, first 60 shown. Updated 2026-12-21.</summary>
+<summary>Table as text: published 2026-12-22 by Uganda Revenue Authority — 281 rates, first 60 shown. Updated 2026-12-22.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | AED | UGX | export | 1132.2407 |
 | AED | UGX | import | 1143.1317 |
-| AED | UGX | income_tax | 1177.7224 |
+| AED | UGX | income_tax | 1177.6262 |
 | AED | UGX | vat | 1143.1317 |
 | AUD | UGX | export | 2826.0642 |
 | AUD | UGX | import | 2853.2519 |
-| AUD | UGX | income_tax | 2800.7483 |
+| AUD | UGX | income_tax | 2805.0738 |
 | AUD | UGX | vat | 2853.2519 |
 | BHD | UGX | export | 11059.7194 |
 | BHD | UGX | import | 11166.1024 |
@@ -50,7 +50,7 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 | BHD | UGX | vat | 11166.1024 |
 | BIF | UGX | export | 1.3847 |
 | BIF | UGX | import | 1.398 |
-| BIF | UGX | income_tax | 1.4372 |
+| BIF | UGX | income_tax | 1.4375 |
 | BIF | UGX | vat | 1.398 |
 | BND | UGX | export | 3251.6501 |
 | BND | UGX | import | 3282.9276 |
@@ -66,7 +66,7 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 | BWP | UGX | vat | 304.1114 |
 | CAD | UGX | export | 2930.3106 |
 | CAD | UGX | import | 2958.4976 |
-| CAD | UGX | income_tax | 3002.6587 |
+| CAD | UGX | income_tax | 3010.8099 |
 | CAD | UGX | vat | 2958.4976 |
 | CDF | UGX | export | 1.7881 |
 | CDF | UGX | import | 1.8053 |
@@ -74,7 +74,7 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 | CDF | UGX | vat | 1.8053 |
 | CHF | UGX | export | 5007.0803 |
 | CHF | UGX | import | 5055.2462 |
-| CHF | UGX | income_tax | 4986.7189 |
+| CHF | UGX | income_tax | 4992.7627 |
 | CHF | UGX | vat | 5055.2462 |
 | CLP | UGX | export | 4.2538 |
 | CLP | UGX | import | 4.2947 |
@@ -82,7 +82,7 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 | CLP | UGX | vat | 4.2947 |
 | CNY | UGX | export | 623.6812 |
 | CNY | UGX | import | 629.6803 |
-| CNY | UGX | income_tax | 644.9827 |
+| CNY | UGX | income_tax | 644.8385 |
 | CNY | UGX | vat | 629.6803 |
 | COP | UGX | export | 1.2969 |
 | COP | UGX | import | 1.3094 |
