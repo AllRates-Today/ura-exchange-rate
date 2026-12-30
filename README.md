@@ -32,69 +32,69 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-29 by Uganda Revenue Authority — 281 rates, first 60 shown. Updated 2026-12-29.</summary>
+<summary>Table as text: published 2026-12-30 by Uganda Revenue Authority — 281 rates, first 60 shown. Updated 2026-12-30.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | AED | UGX | export | 1132.2407 |
 | AED | UGX | import | 1143.1317 |
-| AED | UGX | income_tax | 1174.9823 |
+| AED | UGX | income_tax | 1176.2132 |
 | AED | UGX | vat | 1143.1317 |
 | AUD | UGX | export | 2826.0642 |
 | AUD | UGX | import | 2853.2519 |
-| AUD | UGX | income_tax | 2809.6528 |
+| AUD | UGX | income_tax | 2804.7323 |
 | AUD | UGX | vat | 2853.2519 |
 | BHD | UGX | export | 11059.7194 |
 | BHD | UGX | import | 11166.1024 |
-| BHD | UGX | income_tax | 11476.7021 |
+| BHD | UGX | income_tax | 11490.1329 |
 | BHD | UGX | vat | 11166.1024 |
 | BIF | UGX | export | 1.3847 |
 | BIF | UGX | import | 1.398 |
-| BIF | UGX | income_tax | 1.4345 |
+| BIF | UGX | income_tax | 1.4353 |
 | BIF | UGX | vat | 1.398 |
 | BND | UGX | export | 3251.6501 |
 | BND | UGX | import | 3282.9276 |
-| BND | UGX | income_tax | 3374.2465 |
+| BND | UGX | income_tax | 3378.1953 |
 | BND | UGX | vat | 3282.9276 |
 | BRL | UGX | export | 764.67 |
 | BRL | UGX | import | 772.0253 |
-| BRL | UGX | income_tax | 793.5002 |
+| BRL | UGX | income_tax | 794.4288 |
 | BRL | UGX | vat | 772.0253 |
 | BWP | UGX | export | 301.2141 |
 | BWP | UGX | import | 304.1114 |
-| BWP | UGX | income_tax | 312.5707 |
+| BWP | UGX | income_tax | 312.9365 |
 | BWP | UGX | vat | 304.1114 |
 | CAD | UGX | export | 2930.3106 |
 | CAD | UGX | import | 2958.4976 |
-| CAD | UGX | income_tax | 3003.8913 |
+| CAD | UGX | income_tax | 2996.4558 |
 | CAD | UGX | vat | 2958.4976 |
 | CDF | UGX | export | 1.7881 |
 | CDF | UGX | import | 1.8053 |
-| CDF | UGX | income_tax | 1.8556 |
+| CDF | UGX | income_tax | 1.8577 |
 | CDF | UGX | vat | 1.8053 |
 | CHF | UGX | export | 5007.0803 |
 | CHF | UGX | import | 5055.2462 |
-| CHF | UGX | income_tax | 4984.6829 |
+| CHF | UGX | income_tax | 4983.6083 |
 | CHF | UGX | vat | 5055.2462 |
 | CLP | UGX | export | 4.2538 |
 | CLP | UGX | import | 4.2947 |
-| CLP | UGX | income_tax | 4.4142 |
+| CLP | UGX | income_tax | 4.4194 |
 | CLP | UGX | vat | 4.2947 |
 | CNY | UGX | export | 623.6812 |
 | CNY | UGX | import | 629.6803 |
-| CNY | UGX | income_tax | 646.6571 |
+| CNY | UGX | income_tax | 648.3466 |
 | CNY | UGX | vat | 629.6803 |
 | COP | UGX | export | 1.2969 |
 | COP | UGX | import | 1.3094 |
-| COP | UGX | income_tax | 1.3458 |
+| COP | UGX | income_tax | 1.3474 |
 | COP | UGX | vat | 1.3094 |
 | CRC | UGX | export | 9.1595 |
 | CRC | UGX | import | 9.2476 |
-| CRC | UGX | income_tax | 9.5049 |
+| CRC | UGX | income_tax | 9.516 |
 | CRC | UGX | vat | 9.2476 |
 | CZK | UGX | export | 191.4841 |
 | CZK | UGX | import | 193.326 |
-| CZK | UGX | income_tax | 198.7036 |
+| CZK | UGX | income_tax | 198.9361 |
 | CZK | UGX | vat | 193.326 |
 
 </details>
